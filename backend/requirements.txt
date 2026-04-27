@@ -8,6 +8,6 @@ channels>=4.0
 channels-redis>=4.0
 daphne>=4.0
 psycopg2-binary>=2.9
-sentry-sdk[django]>=2.0
+sentry-sdk[django]>=2.58.0
 dj-database-url>=2.0
 whitenoise>=6.0
